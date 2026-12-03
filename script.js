@@ -32,6 +32,8 @@ const infocard = document.getElementById("info-card");
 // S – Saturation: How strong or dull is the color?
 // L – Lightness: How light or dark is the color? 
 
+
+
 //basecolor.addEventListener("input",colorchange)
 analogous.addEventListener("click",colorchange);
 function hslconv(){
@@ -351,6 +353,8 @@ let harmonyInfo = [
  function showinfo(title, desc){
     infotitle.textContent= title;
     infodesc.textContent= desc;
+      infocard.classList.add("active");
+  
  }
 
  
